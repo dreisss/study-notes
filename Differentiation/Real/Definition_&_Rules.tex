@@ -1,0 +1,87 @@
+\documentclass[12pt, openright, a4paper, twoside, english, brazil]{article}
+\usepackage[top=3cm, bottom=2cm, left=3cm, right=2cm]{geometry}
+
+\usepackage{mathtools}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[utf8]{inputenc}
+\usepackage[portuguese]{babel}
+\usepackage[T1]{fontenc}
+\usepackage{titlesec}
+\usepackage{libertine}
+\usepackage{newtxmath}
+
+\usepackage{enumerate} % to better lists
+\usepackage{hyperref} % to links
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue,
+  filecolor=magenta,
+  urlcolor=red,
+}
+
+% \usepackage{tikz} % to graphics
+% \usepackage{pgfplots} % to plots
+
+% \newcommand{\df}[2]{\frac{d#1}{d#2}} % derivative
+
+\titleformat{\section}[block]{\bf\raggedright\normalsize}{\thesection}{1em}{}[]
+\titlespacing*{\section}{0pt}{1.5em}{0.75em}[0pt]
+\titleformat{\subsection}[block]{\raggedright\normalsize}{\bf\thesubsection.}{1em}{}[]
+\titlespacing*{\subsection}{0pt}{1.5em}{0.75em}[0pt]
+
+% -----------------------------------------------------------------------------
+
+\title{Diferenciação - Definição e Regras}
+\author{Davi Reis}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+{\bf\flushleft Pré Requisitos:}
+\begin{enumerate}
+  \item \href{https://TODO}{Intervalos}
+  \item \href{https://TODO}{Funções}
+  \item \href{https://TODO}{Limites}
+\end{enumerate}
+
+\section{Definição}
+(Baby Rudin ch. 05) Seja $f$ definida (e de valores reais) em
+$[a,b]$. Para qualquer $x\in [a,b]$ temos o cociente:
+$$\phi(t)=\frac{f(t)-f(x)}{t-x} (a<t<b, t\ne x)$$
+e definimos:
+$$f'(x)=\lim_{t\to x}\phi(t)$$
+
+Associamos então a função $f'$ aos pontos em que o limite existe e é
+chamada de derivada de $f$. Se $f'$ é definida em um ponto $x$,
+dizemos que $f$ é diferenciável em $x$. E se $f'$ é definida em todos
+os pontos em $E\subset [a,b]$, então dizemos que $f$ é diferenciável em $E$.
+
+\section{Propriedades}
+\begin{enumerate}[(P1)]
+  \item $\displaystyle (f+g)'(x)=f'(x)+g'(x)$
+  \item $\displaystyle (fg)'(x)=f'(x)g(x)+f(x)g'(x)$
+  \item $\displaystyle (f/g)'(x)=\frac{f'(x)g(x)-f(x)g'(x)}{g^2(x)},(g(x)\ne 0)$
+  \item $\displaystyle (f(g(x)))'=f'(g(x))g'(x)$ (a regra da cadeia)
+\end{enumerate}
+
+\section{Observações Úteis}
+\begin{enumerate}[(O1)]
+  \item Podemos fazer substituições quando necessário: exemplos...
+\end{enumerate}
+
+\section{Exemplos}
+\begin{enumerate}[(EX1)]
+  \item $\displaystyle f(x)=k,k\in\mathbb R\implies f'(x)=0$
+  \item $\displaystyle f(x)=kg(x),k\in\mathbb R\implies f'(x)=kg'(x)$
+  \item $\displaystyle f(x)=x\implies f'(x)=1$
+  \item $\displaystyle f(x)=x^n,n\in\mathbb R\implies f'(x)=nx^{n-1}$
+  \item $\displaystyle f(x)=\sin(x)\implies f'(x)=\cos(x)$
+  \item $\displaystyle f(x)=\cos(x)\implies f'(x)=-\sin(x)$
+  \item $\displaystyle f(x)=e^x\implies f'(x)=e^x$
+\end{enumerate}
+
+\end{document}
